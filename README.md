@@ -1,5 +1,5 @@
 # EmployeeExpenses
-A program that calculates employee expenses.
+A program for employee expenses.
 
 An in class assignment with the following instructions.
 
